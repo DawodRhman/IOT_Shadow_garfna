@@ -1,0 +1,4 @@
+python-dotenv
+paho-mqtt
+influxdb-client
+certifi

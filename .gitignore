@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+grafana-data/
+influxdb-data/
+cloud_queue.jsonl
+certs/
